@@ -312,3 +312,16 @@ The smallness is intentional.
 
 MIT
 <small>Do whatever you want. Just don’t pretend it’s something it isn’t.</small>
+
+
+## Website
+
+The public site is built with Glint itself. Homepage demos, the docs shell, and search are native Glint custom elements; the documentation source lives in `site/public/content/`.
+
+```sh
+npm run dev:site
+npm run build:site
+npm run preview:site
+```
+
+`build:site` writes `site-dist/` and includes `200.html` for Surge's client-route fallback. It does not publish the site.

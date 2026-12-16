@@ -13,7 +13,10 @@
     "build": "rollup -c",
     "test:browser": "node test/browser-smoke.js",
     "build:examples": "vite build",
-    "preview:examples": "vite preview"
+    "preview:examples": "vite preview",
+    "dev:site": "vite --config vite.site.config.js",
+    "build:site": "vite build --config vite.site.config.js && node scripts/finish-site-build.js",
+    "preview:site": "vite preview --config vite.site.config.js"
   },
   "exports": {
     ".": "./src/index.js",
@@ -45,7 +48,7 @@
   "bugs": {
     "url": "https://github.com/toddpress/glint/issues"
   },
-  "homepage": "https://glintjs.vercel.app/",
+  "homepage": "https://glint.surge.sh/",
   "devDependencies": {
     "@rollup/plugin-node-resolve": "^16.0.3",
     "jsdom": "26.1.0",
